@@ -1,0 +1,118 @@
+.home{
+ 
+ height: 400px;
+ border-radius: 50%;
+ width: 400px;
+}
+
+
+ 
+ 
+
+ .rounded-img img{
+  border-radius: 50%;
+  height: 400px;
+  width: 400px;
+ margin-top: 100px;
+ }
+ .row-height{
+  height: 600px;
+ }
+ .containt{
+  margin-top: 150px;
+ }
+ .About-img img{
+  border-radius: 50%;
+  height: 400px;
+  width: 400px;
+  margin-top: 100px;
+  margin-left: 100px;
+ 
+ }
+ .skill-card{
+  width: 150px;
+  margin: 40px;
+
+ }
+ .card-row{
+  display: flex;
+  justify-content: center;
+ }
+ .card-title img{
+  height: 80px;
+  width: 80px;
+  border-radius: 50%;
+
+ }
+ .i{
+  height: 300px;
+  width: 300px;
+  margin: 20px;
+ }
+ .certi-height{
+  display: flex;
+  justify-content: center;
+ }
+ .Quali-height{
+  width: 700px;
+  margin-top: 50px;
+ 
+ }
+ .quali-col{
+ display: flex;
+  justify-content: center;
+  text-align: center;
+  
+ }
+ .button{
+  margin-left: 150px;
+ }
+ .contant{
+  margin-left:100px ;
+  margin-top: 100px;
+ }
+ .form{
+  margin-left:150px ;
+ }
+ .bg-mycolor{
+  background:rgb(2, 0, 15) ;
+ }
+ .hover:hover{
+  transform: scale(1.1);
+  transition:2s ;
+ }
+ .after-hover{
+  transition:2s ;
+
+ }
+ .shadow img{
+  box-shadow: 0px 0px 20px 5px rgb(0, 98, 255),0px 0px 20px 10px white;
+ }
+ .shadow{
+  box-shadow: 0px 0px 20px 5px rgb(0, 98, 255),0px 0px 20px 15px white;
+ }
+ /* service */
+ .service{
+    margin-left: 400px;
+ }
+ .service-card{
+    height: 300px; 
+    width: 400px;
+ }
+ .service-img{
+    height: 40px;
+    width: 40px;
+ }
+ /* footer */
+ .footer-color{
+   background: black;
+   height: 400px;
+   
+ }
+ .footer-contant{
+   word-spacing:40px;
+ }
+ .a{
+   text-decoration: none;
+   color: white;
+ }
