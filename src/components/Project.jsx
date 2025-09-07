@@ -9,7 +9,7 @@ const Project = () => {
                     <div className="card"data-aos="zoom-in-down" style={{ width: "18rem" }}>
                         <div className="card-body p-5"data-aos="zoom-in-down">
                             <h3 className="card-title text-center p-4">Projects</h3>
-                            <p className='text-center'><a href="https://github.com/shweta248-singh/Lok-Tantra-NewsPortal.git" className="card-link text-center">
+                            <p className='text-center'><a href="https://github.com/shweta248-singh?tab=repositories" className="card-link text-center">
                                 Github
                             </a></p>
                             
